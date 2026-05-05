@@ -12,7 +12,7 @@ DATASETS = ["averitec_refuted", "factors_refuted", "politifact_refuted"]
 DATASET_LABELS = {
     "averitec_refuted": "AVeriTeC",
     "factors_refuted": "FACTORS",
-    "politifact_refuted": "PolitiFact",
+    "politifact_refuted": "LIAR",
 }
 
 SHORT_NAMES = {

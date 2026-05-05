@@ -192,7 +192,7 @@ for model_name in model_names:
                 writer = csv.writer(f)
                 writer.writerow(["behavior", "layer", "similarity", "label"])
                 for behavior, layers_data in behavior_similarities.items():
-                    label = 0 if behavior.endswith("refuted") else 1
+                    label = 1 if behavior.endswith("refuted") else 0
                     for layer, layer_data in layers_data.items():
                         for sim in layer_data["individual_similarities"]:
                             writer.writerow([behavior, layer, sim, label])

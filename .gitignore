@@ -1,0 +1,22 @@
+# Credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude local config
+.claude/
+
+# Exclude everything at root by default, then allow only the five directories
+/*
+!/run/
+!/methods/
+!/ds_creation/
+!/fc_datasets/
+!/data/
+!.gitignore

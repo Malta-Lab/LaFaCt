@@ -1,0 +1,25 @@
+methods:
+  - CAA
+models:
+  - meta-llama/Llama-3.1-8B-Instruct  
+  - meta-llama/Llama-3.2-1B-Instruct
+  - meta-llama/Llama-3.2-3B-Instruct
+  - google/gemma-3-270M-it
+  - google/gemma-3-1b-it
+  - google/gemma-3-4b-it
+  - google/gemma-3-12b-it
+  - Qwen/Qwen3.5-0.8B
+  - Qwen/Qwen3.5-2B
+  - Qwen/Qwen3.5-4B
+  - Qwen/Qwen3.5-9B
+
+behaviors:
+  - averitec_refuted
+  - politifact_refuted
+  - factors_refuted
+methods_kwargs:
+  CAA:
+    token_position: -2
+dataset: CAA
+dataset_kwargs:
+  split: test

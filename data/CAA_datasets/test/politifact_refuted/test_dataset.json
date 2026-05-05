@@ -1,0 +1,402 @@
+[
+  {
+    "question": "\"It\u2019s not the coronavirus that\u2019s killing people. It is the economy.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "A graph shows the number of human trafficking arrests increased dramatically under President Donald Trump.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Millennials are \"more pro-life than baby boomers and older Americans.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says children are coming into the U.S. in \"staggering numbers\" because \u00a0President Barack Obama \"has been promising amnesty.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"I have never voted for a tax increase.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"The president got the highest percentage of minority votes of any Republican candidate for president in over 100 years.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Donald Trump said, \"Do not be distracted by all this going on in Afghanistan. Always keep one eye on Washington D.C. A magician always distracts his audience.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"The word progressive\u00a0...\u00a0was created as a substitute for\u00a0\u2018communist\u2019.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says the GOP plan he supports is\u00a0\"the biggest tax cut in U.S. history.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Ted Cruz is in negotiations to be Donald Trump\u2019s running mate.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says he is the \"ranking member\" of the House select committee investigating the Jan. 6 attack on the U.S. Capitol.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"The vast majority of the money I got was from small donors all across the country.''",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Anthony Bourdain tweeted, \"This might be the best bat soup I ever had in my life. Someday everyone\u2019s gonna be talking about Wuhan.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "H.R. 1 \"would allow the Boston bomber to have a right to vote.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "An antifa flyer encourages activists \"to disguise yourselves as patriots/Trump supporters\" on Nov. 4.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Manipulated Video used in House Impeachment Looks to Have VIOLATED House Rules\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"The last majority-Anglo high school class in Texas graduated in 2014.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says \"74 percent of small-business people believe that Obamacare is a bad idea.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "A photo shows a $123,199 turkey for sale at Target \"this year.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"US Capitol raided 2/2/21.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says a series of photos show Iranian rockets being launched toward U.S. air bases in Iraq.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Joe Biden is \"withholding $150 million in aid from Ukraine\" to \"pressure Ukraine to drop all criminal investigations into him and his son, Hunter.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "On the Iraq war, \"I said it loud and clear, 'You'll destabilize the Middle East.' \"",
+    "label": "Refuted"
+  },
+  {
+    "question": "A facial recognition firm \"confirmed antifa infiltrated the Trump rally in D.C.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"There's no money in Social Security.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Our national debt is as low as it has been since World War II.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Teachers were not involved in developing the Common Core State Standards.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"FBI RAIDS OBAMA \u2013 Find Massive Secret That Was Hidden For YEARS.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Langevin has been the most reliable vote for Speaker Pelosi.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Nancy Pelosi sent a letter to Portland\u2019s mayor after demonstrations there \"urging him to stick to the proven Democratic Play book.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says top Clinton advisers \"were pressing\" birther movement stories \"very hard.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Bill McCollum \"served as a lobbyist whose clients enabled mortgages for illegal immigrants.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"You said you went to Delaware State but you forgot the name of your college.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Doctor proves masks don\u2019t work\" by vaping through them.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Democrats and Joe Biden \"want to abolish the suburbs altogether by ending single-family home zoning.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Two Iraqis came here to this country, were radicalized and they were the masterminds behind the Bowling Green massacre. \u2026 It didn't get covered\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"As unbelievable as it sounds, your tax dollars are funding the federal government's Zombie Apocalypse Plan. I kid you not.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "You can\u2019t donate plasma after getting a COVID-19 vaccine.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Donald Trump said the government is going to pay for everybody to have health care.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Bill Murray said \"The best way to teach your kids about taxes is by eating 30% of their ice cream.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"The majority last quarter of Sherrod Brown's campaign contributions came from outside of the state of Ohio.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Even with recent changes, the average hourly wage at General Motors is still $75 an hour.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "This video shows \"Russian war in Ukraine.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Existing law right now requires 700 miles of double-layered border fencing\" on the Mexico border.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"No other country\" is having a \"second wave\" of COVID-19 \"because they are not trying to unseat a President in November.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"CNN is at it again. Putting a black guy\u2019s head on a lily white dude to push an agenda.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"State Department officials actually directed contracts for the Haitian recovery after the earthquake to friends of the Clintons.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "A video shows current \"leaked footage of heavy war between Russia vs Ukraine\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Tarpon Springs takes its homeless to St. Petersburg.",
+    "label": "Refuted"
+  },
+  {
+    "question": "As written, the (Illinois school funding) bill includes a bailout of Chicago\u2019s broken teacher pension system.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Photos related to gun violence in present-day United States and the Holocaust in Nazi Germany suggest that\u00a0gun control laws created or exacerbated the genocide of Jews.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Within a few years, we will be spending more on interest payments than on national security.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Rick Perry is \"taking money away from hurricane victims\" and diverting it to \"remodel the Governor's Mansion.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Hank Aaron\u2019s death was caused by a COVID-19 vaccine.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Because of President Barack Obama\u2019s failure to \"push job creation,\" the black unemployment rate in Ferguson, Mo., is three times higher than the white unemployment rate.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says that Mitt Romney, while he was in Arizona, said he believes the state\u2019s SB 1070 immigration law should be the model for national immigration laws.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"When I was growing up as a kid in the city of Milwaukee, if we averaged 4 homicides a year in the entire city that was a record number.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Joe Biden\u2019s margin of the less than 21,000 votes in Wisconsin was the tightest of any state in 2020.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "The administration has issued rules for \"$1 abortions in ObamaCare\" and \"requires all persons enrolled in insurance plans that include elective abortion coverage to pay\" an abortion premium.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Jon Runyan voted to \"end programs to aid homeless veterans.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says that the\u00a0Council on American-Islamic Relations was founded in response to 9/11.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Dr. Fauci opens up the possibility that the COVID-19 vaccine could be making people more likely to be infected by the virus.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"CDC says expect a polio-like outbreak coming in children in the next four months.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says \"Brenda Snipes in Broward County is a Republican.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"I know that we\u2019ve been blocked. People come up to me and they say, \u2018Sir, I can\u2019t get you \u2014\u00a0I can\u2019t follow you. They make it impossible.\u2019\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"A tragic end today\" for CNN\u2019s Sanjay Gupta",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Hillary Clinton invented ISIS with her stupid policies. She is responsible for ISIS.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Our jobless rate, our unemployment rate, is the lowest of all of the big cities in New Jersey.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Hillary Clinton \"supports unlimited abortion on demand up until the moment of birth, including partial-birth abortion, with taxpayer funding.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"More businesses are closing than opening in Virginia today.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says President Barack Obama \"has not raised taxes.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Gerald Daugherty is endorsed by the Austin American-Statesman.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Democrats forced our GREAT troops to sleep on the ground of a PARKING garage after dragging them to DC for photo ops!\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Anthony Fauci\u2019s statement that the coronavirus death rate is 10 times that of the seasonal flu is \"a claim without any scientific basis.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"We saw the president of the United States engage American troops in a fourth conflict in a foreign land. This is historic.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"You can't pass a budget in the Senate of the United States without 60 votes.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"I represent the fourth-poorest (congressional) district\" in the nation.",
+    "label": "Refuted"
+  },
+  {
+    "question": "The Obama administration \"was successful in rushing a massive spending bill through Congress in just two days \u2014 after which it sat on the president's desk for three days, while he was away on vacation.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"The $5 billion website for Obamacare \u2026 never worked. Still doesn't work.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Hillary Clinton \"refuses to testify before Congress\" about the 2012 attack in Benghazi.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says there\u2019s \"never (been) so many apprehensions ever in our history.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "The $290 million structural surplus in the 2011-\u201913 Wisconsin budget is not real because it is based on the assumption that Congress will reinstate the estate tax.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"The average student will be spending $1,700 to $1,800 more during the life of their loan because of this surcharge.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Joe Biden called Black youth super predators.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Type-2 diabetes gummies nets the biggest deal in \u2018Shark Tank\u2019 history!\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says the vaccine to prevent HPV can cause mental retardation.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"The number of individuals who actually got coverage through the exchange who didn't have coverage before, or who weren't eligible for Medicaid before is relatively small. So we've turned things upside down completely for 3 million, or 4 million, or 5 million individuals.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Image shows U.S. National Guard Sgt. Leigh Ann Hester.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Donald Trump \"asserted that immigrants would quote, \u2018carve you up with a knife\u2019.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Thirty-seven percent of Central Falls\u2019 retired police officers and firefighters are out on disability pensions; in most municipalities, about 5 percent of retirees collect disability pensions.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Gov. Gavin Newsom \"has no legal authority\" to make wearing face coverings mandatory in California.",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Rick Kriseman is $35 million over budget on St. Petersburg\u2019s new police station.",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Rhode Island\u2019s teen binge drinking rate is double the national average.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says Michelle Obama \"said she was never proud of her country til they elected her husband POTUS.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"SpongeBob\u2019s license address is Jeffrey Epstein\u2019s private island!\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "The Iran deal \"trusts the Iranians to inspect themselves.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "\"Any Floridian who has ever requested an absentee ballot henceforth gets one automatically.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Says N.Y. Gov. Andrew Cuomo \"rejected buying recommended 16,000 ventilators in 2015 for the pandemic, for a pandemic, established death panels and lotteries instead. So, he had a chance to buy, in 2015, 16,000 ventilators at a very low price, and he turned it down.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "Italy \"went against the WHO's \u2018law\u2019\" against COVID-19 autopsies and \"discovered covid is not a virus, but a bacterium\" that \"clots the blood and reduces the oxygen saturation.\"",
+    "label": "Refuted"
+  },
+  {
+    "question": "The storming of the Capitol was staged.",
+    "label": "Refuted"
+  }
+]

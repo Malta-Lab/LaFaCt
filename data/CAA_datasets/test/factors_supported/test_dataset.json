@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Photograph shows a kayaker being trailed by a Great White shark",
+    "label": "Supported"
+  },
+  {
+    "question": "Stephen Hawking once said, \"Science is not only a disciple of reason but, also, one of romance and passion.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "Ukrainian President Volodymr Zelenskyy said in June 2023 that the country would hold no elections until its war with Russia ends.",
+    "label": "Supported"
+  },
+  {
+    "question": "A photograph shared widely on social media in July 2019 shows former U.S. Secretary of Labor Alex Acosta and his family.",
+    "label": "Supported"
+  },
+  {
+    "question": "A photo being shared online in May 2024 authentically shows the dwarf planet Pluto.",
+    "label": "Supported"
+  },
+  {
+    "question": "Did Joe Biden Say He Has Cancer?",
+    "label": "Supported"
+  },
+  {
+    "question": "\"We sell arms to 60% of the world's autocrats. We are the world's largest arms exporters.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "U.S. President Donald Trump's personal attorney Rudy Giuliani suggested using a legal tactic seen in the 1992 movie \"My Cousin Vinny\" in a court case about 2020 voting.",
+    "label": "Supported"
+  },
+  {
+    "question": "U.S. Sen. Majority Leader Mitch McConnell said that U.S. President Trump \"provoked\" the attack on the Capitol.",
+    "label": "Supported"
+  },
+  {
+    "question": "In 2020, when Raphael Warnock ran a campaign ad featuring himself with a beagle, \"that wasn't his dog.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "If Ireland's population density was the same as England, its population would be 35 million people.",
+    "label": "Supported"
+  },
+  {
+    "question": "On May 9, 2024, Israel's National Security Minister Itamar Ben-Gvir posted on X, \"Hamas \u2764\ufe0f Biden.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "Christa B. Allen, the actor who played the 13-year-old version of the character Jenna in the Jennifer Garner film, \"13 Going on 30,\" is almost 30 herself.",
+    "label": "Supported"
+  },
+  {
+    "question": "\"Half the kids coming out of college this year \u2026 can't find a job, or a job that's consistent with a college degree.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "\"A million people a year come into the U.S. legally. No other country even comes close to that figure.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "A woman seeking to bring her peacock along on a flight as an emotional support animal was denied permission to do so by United Airlines.",
+    "label": "Supported"
+  },
+  {
+    "question": "Does the Defense Department facilitate abortions for the military?",
+    "label": "Supported"
+  },
+  {
+    "question": "Carl Sagan once speculated about the dangers of a future United States in which \"key manufacturing industries have slipped away to other countries\", where people \"have lost the ability to set their own agendas or knowledgeably question those in authority\" and \"no one representing the public interest can even grasp the issues\".",
+    "label": "Supported"
+  },
+  {
+    "question": "Says the \"last non-partisan commission to improve the voting experience in America concluded that #VoterID was necessary.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "If you have a pacemaker, you can donate it to a dog after you die.",
+    "label": "Supported"
+  },
+  {
+    "question": "Dick Farrel, a radio host who fervently opposed COVID-19 vaccines and expressed skepticism about the virus, died of complications from COVID-19 in August 2021.",
+    "label": "Supported"
+  },
+  {
+    "question": "A 2019 blogpost authored by Dominic Cummings was recently edited to include a warning about coronavirus.",
+    "label": "Supported"
+  },
+  {
+    "question": "Tim Walz: Does law let parent's child be taken over sex changes?",
+    "label": "Supported"
+  },
+  {
+    "question": "Supermodel Kate Moss once said, \"Nothing tastes as good as skinny feels.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "The 2020 Census count will result in shifts that include some states gaining U.S. House of Representative seats and Electoral College votes, others losing.",
+    "label": "Supported"
+  },
+  {
+    "question": "Yes, man lived in jungle for 41 years after Vietnam War, knew little of women",
+    "label": "Supported"
+  },
+  {
+    "question": "\"Photo ID is not required for those who vote by mail.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "Mychal Massie wrote an opinion piece entitled \"Why I Do Not Like the Obamas",
+    "label": "Supported"
+  },
+  {
+    "question": "A Boeing B-17E bomber from World War II was found in the jungle with coffee still in thermoses.",
+    "label": "Supported"
+  },
+  {
+    "question": "Photo of woman playing solitaire while people queue not from South Africa",
+    "label": "Supported"
+  },
+  {
+    "question": "Comparison of Tanya McDowell and Felicity Huffman sentences misleading",
+    "label": "Supported"
+  },
+  {
+    "question": "A news reporter in Florida was diagnosed with cancer after a viewer spotted a lump in her throat during a broadcast.",
+    "label": "Supported"
+  },
+  {
+    "question": "The Trump Administration's policies have halted a research effort seeking a cure for HIV.",
+    "label": "Supported"
+  },
+  {
+    "question": "There is strong evidence that in 2022, delays in Northern Ireland's emergency departments led to the premature deaths of 1,434 people.",
+    "label": "Supported"
+  },
+  {
+    "question": "Some Instant Pot cookers are overheating and having meltdowns.",
+    "label": "Supported"
+  },
+  {
+    "question": "U.S. presidents have little control over the price that consumers pay for gasoline. It depends mostly on the price of crude oil, which is set on the global market, based largely on worldwide supply and demand. Yet Republican campaign ads have falsely claimed or suggested that President Joe Biden and Democrats are solely to blame for the prices that motorists are paying at the pump.",
+    "label": "Supported"
+  },
+  {
+    "question": "Warning about CryptoLocker malware that holds computer files for ransom.",
+    "label": "Supported"
+  },
+  {
+    "question": "More disabled people have entered the workplace during this government.",
+    "label": "Supported"
+  },
+  {
+    "question": "As a percentage of GDP, government spending on the NHS is set to fall.",
+    "label": "Supported"
+  },
+  {
+    "question": "Will 2025 be the first time Green Bay, Wisconsin hosts the NFL draft?",
+    "label": "Supported"
+  },
+  {
+    "question": "In a Twitter post shared on March 24, 2022, rapper Ice-T said that he was \"robbed at a gas station in NJ.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "Photographs show a spider devouring a snake caught in its web",
+    "label": "Supported"
+  },
+  {
+    "question": "Mobile, Alabama, police officers once posed and smiled while holding a \"homeless quilt\" made up of confiscated cardboard signs.",
+    "label": "Supported"
+  },
+  {
+    "question": "Will Wisconsin private school voucher caps end in 2025?",
+    "label": "Supported"
+  },
+  {
+    "question": "A legal judgment over Article 50 doesn't stop us from leaving the EU.",
+    "label": "Supported"
+  },
+  {
+    "question": "Major General Paul Eaton said President Trump's decertification of an existing nuclear deal with Iran deal \"dishonors America.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "Says Donald Trump's foundation \"took money other people gave to his charity and then bought a six-foot-tall painting of himself.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "The Instagram account for Pope Francis \"liked\" a racy image of a Brazilian model.",
+    "label": "Supported"
+  },
+  {
+    "question": "\"I became a Republican sooner in my life than\" Ronald Reagan did in his.",
+    "label": "Supported"
+  },
+  {
+    "question": "A teacher trained in the use of firearms accidentally discharged a handgun in a California classroom, causing minor injury to a student.",
+    "label": "Supported"
+  },
+  {
+    "question": "There are data security risks associated with the face-altering app Voil\u00e0 AI Artist Cartoon Photo.",
+    "label": "Supported"
+  },
+  {
+    "question": "Yes, South Africa's Khanye Colliery mine advertising learnerships on Facebook",
+    "label": "Supported"
+  },
+  {
+    "question": "A meme that was posted to Facebook on July 26, 2021, accurately outlines Filipino weightlifter Hidilyn Diaz's experience at Summer Olympics over the years.",
+    "label": "Supported"
+  },
+  {
+    "question": "A TikTok video depicted a McDonald's employee cooking and storing the McRib menu item.",
+    "label": "Supported"
+  },
+  {
+    "question": "\"The money with which my wife purchased an apartment in France has been included in my assets declaration for years.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "Video footage documented that former U.S. President Donald Trump was kicked out of a church by the pastor.",
+    "label": "Supported"
+  },
+  {
+    "question": "A Facebook message requesting Christmas cards for 8-year-old burn victim Safyre Terry is legit.",
+    "label": "Supported"
+  },
+  {
+    "question": "It's that time of year when we ask for your support. Yes, it's time for the annual Webby Awards. Thanks to you, FactCheck.org has won the Webby People's Voice award for four years running. It's a recognition of the fact that you share our mission of holding politicians accountable. Now, we'd like to repeat \u2014 five-peat? \u2014 with your help. The voting has begun. First, you must register to vote. If you are registered,",
+    "label": "Supported"
+  },
+  {
+    "question": "A Facebook Live video shows careless food waste at a Celina, Ohio Walmart.",
+    "label": "Supported"
+  },
+  {
+    "question": "A photograph shows a massive amethyst geode from Uruguay.",
+    "label": "Supported"
+  },
+  {
+    "question": "Says Republican Sen. John McCain won more votes for president in Cuyahoga County in the 2008 general election than he did in seven states.",
+    "label": "Supported"
+  },
+  {
+    "question": "A video shows two black men being arrested while waiting for a friend at a Starbucks.",
+    "label": "Supported"
+  },
+  {
+    "question": "Fraudsters dupe unwary by telling they they've failed to report for jury duty?",
+    "label": "Supported"
+  },
+  {
+    "question": "Former U.S. President Donald Trump shared a post advocating his reelection on Truth Social that linked to a Washington Post article headlined, \"A Trump dictatorship is increasingly inevitable. We should stop pretending.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "E-mail reproduces interview with documentary filmmaker Pierre Rehov about the psychology of terrorism",
+    "label": "Supported"
+  },
+  {
+    "question": "Kenya's only female white giraffe and her calf were killed by poachers.",
+    "label": "Supported"
+  },
+  {
+    "question": "JD Vance \"literally wrote the foreword for the architect of the Project 2025 agenda.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "An invisible sculpture from artist Salvatore Garau sold at auction for $18,030.",
+    "label": "Supported"
+  },
+  {
+    "question": "President-elect Donald Trump once played tennis with tennis star Serena Williams.",
+    "label": "Supported"
+  },
+  {
+    "question": "The video showcases a huge crowd gathered at Rahul Gandhi's Bharat Jodo Nyay Yatra in Nashik.",
+    "label": "Supported"
+  },
+  {
+    "question": "A New York City Starbucks outlet charged 9/11 rescue workers $130 for three cases of water.",
+    "label": "Supported"
+  },
+  {
+    "question": "A photograph shows an official \"Strange Things\" inspired jersey for the WNBA team Indiana Fever.",
+    "label": "Supported"
+  },
+  {
+    "question": "A photograph shows a humorous sign warning people not to cross a field due to the presence of a bull.",
+    "label": "Supported"
+  },
+  {
+    "question": "Deputy Scott Wood was shot by Black convenience store robbers, and the incident was not widely reported in the national news media.",
+    "label": "Supported"
+  },
+  {
+    "question": "Two weeks before the 2024 presidential election, U.S. President Joe Biden said former President Donald Trump needed to be locked up.",
+    "label": "Supported"
+  },
+  {
+    "question": "A cook working for a frozen Chinese food company created pizza rolls in the 1960s while looking for new ways to use an egg roll-making machine.",
+    "label": "Supported"
+  },
+  {
+    "question": "In July 2021, McCormick & Company, Inc. initiated a voluntary recall of some seasonings due to possible salmonella contamination.",
+    "label": "Supported"
+  },
+  {
+    "question": "On average, three women are killed by men every week, while one in four women has been a victim of rape or sexual assault at some point.",
+    "label": "Supported"
+  },
+  {
+    "question": "Says \"our deficits are falling at the fastest rate in 60 years.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "No publicly available data supports claim that 80% of women who give birth at South African hospital are undocumented Zimbabweans",
+    "label": "Supported"
+  },
+  {
+    "question": "Pope Francis said, \"Being homosexual is not a crime. It's not a crime. Yes, it's a sin. Well, yes, but let's make the distinction first between sin and crime.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "On Nov. 8, 2021, Gaige Grosskreutz told a jury that he advanced toward Kyle Rittenhouse while pointing a gun before Rittenhouse shot him.",
+    "label": "Supported"
+  },
+  {
+    "question": "Three-quarters of COVID-19 cases linked to a series of events in July 2021 in Provincetown, Massachusetts, occurred in fully vaccinated individuals.",
+    "label": "Supported"
+  },
+  {
+    "question": "Yellow caps on Coke bottles have a special meaning.",
+    "label": "Supported"
+  },
+  {
+    "question": "State \"school funding per pupil is down 16 percent compared to 2009, after adjusting for inflation.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "\"We beat the NRA with tough, tough gun laws\" in Colorado.",
+    "label": "Supported"
+  },
+  {
+    "question": "Says the Portland Children's Levy holds its \"administrative expenses to less than 5 percent.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "A photograph shows evangelical Liberty University president Jerry Falwell, Jr. posing next to a woman with his pants unzipped.",
+    "label": "Supported"
+  },
+  {
+    "question": "Says Dick Cheney \"supported gay marriage sooner\" than Hillary Clinton.",
+    "label": "Supported"
+  },
+  {
+    "question": "\"46 percent of women between the age of 16 to 24 despise sexual contact\" in Japan.",
+    "label": "Supported"
+  },
+  {
+    "question": "We are dealing with a situation where the amount set aside for repayment of the debt is much higher than all the money that Yatani is putting together for development expenditure.",
+    "label": "Supported"
+  },
+  {
+    "question": "It's possible to tattoo the whites of your eyes.",
+    "label": "Supported"
+  },
+  {
+    "question": "Can Donald Trump actually be banned from Ireland?",
+    "label": "Supported"
+  },
+  {
+    "question": "An illustration from a withdrawn Yellow Pages ad reveals a risqu\u00e9 image when a portion of it is viewed upside-down.",
+    "label": "Supported"
+  },
+  {
+    "question": "In mid-June 2021, U.S. Rep. Tim Burchett said he believed a series of UFO sightings were not Russian technology but rather developments that originated \"out of our galaxy.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "\"As governor of Florida I defunded Planned Parenthood.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "\"It's now constitutional to ban  in Illinois. Yet, the Illinois General Assembly has failed to allow other cities to have that opportunity.\"",
+    "label": "Supported"
+  },
+  {
+    "question": "The U.S. Speaker of the House has the right to seat or not seat newly elected members of the House.",
+    "label": "Supported"
+  },
+  {
+    "question": "No, UK hasn't declared Ipob, movement seeking Biafra's independence from Nigeria, a 'terrorist group'",
+    "label": "Supported"
+  },
+  {
+    "question": "Rapper and singer Macklemore posted on Instagram, condemning Hamas' killings and kidnappings of Israelis, while also saying, \"We are witnessing an unfolding genocide in Palestine at this very moment. A U.S.-backed human catastrophe in front of our eyes. Gaza is being demolished.\"",
+    "label": "Supported"
+  }
+]
